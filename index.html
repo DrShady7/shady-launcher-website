@@ -218,6 +218,7 @@
           <h2 id="about-title">Independent <span class="grad">by design.</span></h2>
           <p>Shady Launcher is built for Minecraft: Java Edition on Windows. It focuses on the parts of a launcher that matter day to day: clean version management, reliable installs, isolated instances, sensible Java controls, and an interface that stays out of the way.</p>
           <p>Shady Launcher is not a Minecraft client, does not include game assets, and does not bypass Microsoft or Mojang authentication. You still need a legitimate Minecraft: Java Edition account to play online.</p>
+          <p>The launcher itself is written in Rust, a language known for high performance and memory safety, which helps keep launches fast and resource use low.</p>
           <div class="disclaimer-card">
             <strong>Disclaimer</strong>
             <p>Shady Launcher is an independent third-party project. Minecraft is a trademark of Microsoft and Mojang. This project is not affiliated with or endorsed by Microsoft or Mojang.</p>
@@ -276,9 +277,20 @@
           <p>No. It downloads game files from official sources after you choose a version. You need your own legitimate Minecraft: Java Edition account to play online.</p>
         </details>
         <details class="faq reveal">
+          <summary>Why is Shady Launcher built with Rust?</summary>
+          <p>Shady Launcher is written in Rust. Rust is known for strong performance, efficient native applications, and memory-safety features. The launcher uses those properties to keep startup fast and resource use low. This does not mean Rust automatically makes it faster than every other launcher.</p>
+        </details>
+
+        <details class="faq reveal">
           <summary>Where can users find updates?</summary>
           <p>Project updates are published on this website and, once the repository is public, on the project's GitHub page. Release notes will be posted there as well.</p>
         </details>
+      </div>
+    </section>
+
+    <section class="container ad-space" aria-label="Advertisement placeholder">
+      <div class="ad-placeholder">
+        <p>Advertisement</p>
       </div>
     </section>
 
@@ -318,6 +330,7 @@
     <div class="container footer-bottom small muted">
       <span>© <span data-year>2026</span> Shady Launcher. Independent third-party project.</span>
       <span>Not affiliated with or endorsed by Microsoft or Mojang.</span>
+      <span>Shady Launcher is powered by Rust.</span>
     </div>
   </footer>
 
