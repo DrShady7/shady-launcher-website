@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shady Launcher — Your Minecraft. Your Way.</title>
+  <meta name="description" content="Shady Launcher is an independent Windows launcher for Minecraft: Java Edition. Manage versions, Fabric, isolated instances, Java runtimes, and local mods in a focused dark interface.">
+  <meta name="theme-color" content="#08060d">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta property="og:title" content="Shady Launcher — Your Minecraft. Your Way.">
+  <meta property="og:description" content="An independent Windows launcher for Minecraft: Java Edition. Versions, Fabric, isolated instances, Java controls, and local mods in one focused app.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Shady Launcher">
+  <meta property="og:image" content="assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shady Launcher — Your Minecraft. Your Way.">
+  <meta name="twitter:description" content="An independent Windows launcher for Minecraft: Java Edition.">
+  <meta name="twitter:image" content="assets/og-image.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <noscript><style>.reveal{opacity:1 !important;transform:none !important}</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-bg" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-orb bg-orb-a"></div>
+    <div class="bg-orb bg-orb-b"></div>
+  </div>
+
+  <header class="site-header" id="top" data-header>
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#top" aria-label="Shady Launcher home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 7.6c-1-1-2.4-1.6-4-1.6-2.4 0-4 1.2-4 3 0 1.7 1.2 2.5 3.8 3.1 2.6.6 3.9 1.4 3.9 3.2 0 1.9-1.7 3.2-4.2 3.2-1.8 0-3.4-.6-4.5-1.7"/>
+          </svg>
+        </span>
+        <span class="brand-text"><strong>SHADY</strong> <span>LAUNCHER</span></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-small btn-ghost" data-github-link href="https://github.com/" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5Z"/></svg>
+          <span>View on GitHub</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>Independent · Windows 10 / 11 · Minecraft: Java Edition</p>
+        <h1 id="hero-title">Your Minecraft.<br><span class="grad">Your Way.</span></h1>
+        <p class="lead">Shady Launcher is an independent Windows launcher for Minecraft: Java Edition. Manage versions, Fabric installs, isolated instances, Java runtimes, and local mods from one focused, dark interface.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#features">
+            Learn More
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost" data-github-link href="https://github.com/" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5Z"/></svg>
+            <span>View on GitHub</span>
+          </a>
+        </div>
+        <ul class="hero-meta" aria-label="Project facts">
+          <li><span>Platform</span><strong>Windows 10 / 11</strong></li>
+          <li><span>Edition</span><strong>Java Edition</strong></li>
+          <li><span>Model</span><strong>Local-first</strong></li>
+        </ul>
+      </div>
+
+      <div class="hero-art reveal" aria-hidden="true">
+        <div class="art-window">
+          <div class="art-bar">
+            <span class="art-dots"><i></i><i></i><i></i></span>
+            <span class="art-title">SHADY LAUNCHER</span>
+            <span class="art-pill">WINDOWS</span>
+          </div>
+          <div class="art-body">
+            <div class="art-tile art-tile-main">
+              <span class="art-kicker">JAVA EDITION</span>
+              <strong>Ready to launch</strong>
+              <div class="art-line"><span></span></div>
+              <div class="art-tags"><span>Vanilla</span><span>Fabric</span></div>
+            </div>
+            <div class="art-grid">
+              <div class="art-tile"><span class="art-kicker">INSTANCES</span><strong>Isolated</strong></div>
+              <div class="art-tile"><span class="art-kicker">JAVA</span><strong>Managed</strong></div>
+              <div class="art-tile"><span class="art-kicker">MODS</span><strong>Local</strong></div>
+              <div class="art-tile"><span class="art-kicker">THEME</span><strong>Custom</strong></div>
+            </div>
+          </div>
+        </div>
+        <span class="art-float art-float-a">Local-first</span>
+        <span class="art-float art-float-b">No bundled analytics</span>
+      </div>
+    </section>
+
+    <section class="status-band container reveal" aria-label="Project status">
+      <div class="status-item">
+        <span class="status-dot" aria-hidden="true"></span>
+        <div><strong>Current source</strong><span>v2.0.0 release candidate</span></div>
+      </div>
+      <div class="status-item">
+        <span class="status-dot dot-amber" aria-hidden="true"></span>
+        <div><strong>Microsoft sign-in</strong><span>Implemented · live approval pending</span></div>
+      </div>
+      <div class="status-item">
+        <span class="status-dot dot-green" aria-hidden="true"></span>
+        <div><strong>Verified loader paths</strong><span>Vanilla + Fabric</span></div>
+      </div>
+    </section>
+
+    <section id="features" class="section container" aria-labelledby="features-title">
+      <div class="section-head reveal">
+        <p class="eyebrow">Features</p>
+        <h2 id="features-title">Built around <span class="grad">the fundamentals.</span></h2>
+        <p>Everything below is grounded in the current launcher source. Unfinished features are labeled rather than advertised as complete.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="card reveal">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+          </span>
+          <h3>Java Edition &amp; versions</h3>
+          <p>Install and launch Vanilla Minecraft: Java Edition versions from Mojang's official metadata. Offline/local launch stays available when you are not signed in.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8.5 4.7L12 12.4 3.5 7.7 12 3Z"/><path d="m3.5 12 8.5 4.7 8.5-4.7"/><path d="m3.5 16.3 8.5 4.7 8.5-4.7"/></svg>
+          </span>
+          <h3>Fabric loader</h3>
+          <p>Discover and install Fabric after its required Vanilla base version is present. Fabric is the verified mod-loader path in the current build.</p>
+          <span class="tag tag-green">Verified path</span>
+        </article>
+
+        <article class="card reveal">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="12" height="12" rx="2"/><path d="M9 21h10a2 2 0 0 0 2-2V9"/></svg>
+          </span>
+          <h3>Isolated instances</h3>
+          <p>Keep each setup in its own game directory with per-instance RAM and Java overrides, plus duplication and import tools.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10"/><path d="M18 7h2"/><circle cx="16" cy="7" r="2"/><path d="M4 17h2"/><path d="M10 17h10"/><circle cx="8" cy="17" r="2"/></svg>
+          </span>
+          <h3>Java &amp; performance</h3>
+          <p>Detect installed Java runtimes, validate a custom <code>java.exe</code> path, and tune RAM and JVM arguments before launch.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          </span>
+          <h3>Local mod control</h3>
+          <p>Enable, disable, or remove local mods, resource packs, shaders, and screenshots with path-safety checks and confirmations for destructive actions.</p>
+        </article>
+
+        <article class="card card-highlight reveal">
+          <div class="card-topline">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.3 3.2 7.6 7.5 9.5 4.3-1.9 7.5-5.2 7.5-9.5V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <span class="tag tag-amber">Pending approval</span>
+          </div>
+          <h3>Microsoft sign-in</h3>
+          <p>Microsoft's official OAuth 2.0 flow is implemented, including Authorization Code with PKCE and device code. Tokens are protected with Windows DPAPI.</p>
+          <p class="card-note">The pipeline reaches Xbox Live, XSTS, and Minecraft Services. Live sign-in is waiting on Minecraft Services app-registration approval.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.8-.8 1.8-1.8 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-1 .8-1.8 1.8-1.8H16a5 5 0 0 0 5-5c0-3.9-4-7-9-7Z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7.5" r="1"/><circle cx="14.5" cy="7.5" r="1"/></svg>
+          </span>
+          <h3>Customizable interface</h3>
+          <p>Choose from dark theme presets, set a custom accent color, or switch to a light variant without leaving the app.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-topline">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></svg>
+            </span>
+            <span class="tag">Optional</span>
+          </div>
+          <h3>Local AI assistance</h3>
+          <p>Disabled by default. When enabled, Shady can connect to a local Ollama instance on <code>127.0.0.1</code> for diagnostics and help. No cloud AI is used unless you explicitly configure an external endpoint.</p>
+        </article>
+      </div>
+
+      <div class="scope-note reveal">
+        <strong>Honest scope.</strong>
+        <p>Vanilla and Fabric are the verified loader paths. Forge, NeoForge, and Quilt are not complete and are not advertised as supported. Live Microsoft sign-in is implemented but requires Minecraft Services app-registration approval before it can complete.</p>
+      </div>
+    </section>
+
+    <section id="about" class="section container" aria-labelledby="about-title">
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p class="eyebrow">About the project</p>
+          <h2 id="about-title">Independent <span class="grad">by design.</span></h2>
+          <p>Shady Launcher is built for Minecraft: Java Edition on Windows. It focuses on the parts of a launcher that matter day to day: clean version management, reliable installs, isolated instances, sensible Java controls, and an interface that stays out of the way.</p>
+          <p>Shady Launcher is not a Minecraft client, does not include game assets, and does not bypass Microsoft or Mojang authentication. You still need a legitimate Minecraft: Java Edition account to play online.</p>
+          <div class="disclaimer-card">
+            <strong>Disclaimer</strong>
+            <p>Shady Launcher is an independent third-party project. Minecraft is a trademark of Microsoft and Mojang. This project is not affiliated with or endorsed by Microsoft or Mojang.</p>
+          </div>
+        </div>
+
+        <ul class="principles reveal" aria-label="Project principles">
+          <li>
+            <span class="principle-mark" aria-hidden="true"></span>
+            <div><strong>Local-first</strong><p>Your configuration, instances, and logs stay on your PC by default.</p></div>
+          </li>
+          <li>
+            <span class="principle-mark" aria-hidden="true"></span>
+            <div><strong>No bundled analytics</strong><p>The current codebase does not include an analytics or advertising SDK.</p></div>
+          </li>
+          <li>
+            <span class="principle-mark" aria-hidden="true"></span>
+            <div><strong>Official authentication</strong><p>Microsoft sign-in uses Microsoft's own pages. Shady never asks for your password.</p></div>
+          </li>
+          <li>
+            <span class="principle-mark" aria-hidden="true"></span>
+            <div><strong>Clear scope</strong><p>Unsupported loaders and unfinished features are labeled, not advertised.</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="faq" class="section container" aria-labelledby="faq-title">
+      <div class="section-head reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-title">Questions, <span class="grad">answered plainly.</span></h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq reveal">
+          <summary>What is Shady Launcher?</summary>
+          <p>Shady Launcher is an independent Windows launcher for Minecraft: Java Edition. It manages versions, Fabric installs, isolated instances, Java runtimes, local mods, and launch settings in one desktop app.</p>
+        </details>
+        <details class="faq reveal">
+          <summary>What Minecraft edition does it support?</summary>
+          <p>Minecraft: Java Edition on Windows 10 and 11. It does not support Bedrock Edition, consoles, or mobile devices.</p>
+        </details>
+        <details class="faq reveal">
+          <summary>Is a Microsoft account required?</summary>
+          <p>Not for offline/local launch. A Microsoft account is required for authenticated sign-in and online play. Microsoft sign-in is implemented with the official OAuth flow, but live sign-in is currently pending Minecraft Services app-registration approval.</p>
+        </details>
+        <details class="faq reveal">
+          <summary>Is Shady Launcher official?</summary>
+          <p>No. Shady Launcher is an independent third-party project and is not affiliated with or endorsed by Microsoft or Mojang. Minecraft is a trademark of Microsoft and Mojang.</p>
+        </details>
+        <details class="faq reveal">
+          <summary>Does it support Forge, NeoForge, or Quilt?</summary>
+          <p>No. Those loader paths are not complete in the current build. Vanilla and Fabric are the verified paths.</p>
+        </details>
+        <details class="faq reveal">
+          <summary>Does Shady Launcher include Minecraft?</summary>
+          <p>No. It downloads game files from official sources after you choose a version. You need your own legitimate Minecraft: Java Edition account to play online.</p>
+        </details>
+        <details class="faq reveal">
+          <summary>Where can users find updates?</summary>
+          <p>Project updates are published on this website and, once the repository is public, on the project's GitHub page. Release notes will be posted there as well.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="cta-band container reveal" aria-label="Privacy and project links">
+      <div>
+        <h2>Privacy, in plain language.</h2>
+        <p>See exactly what this website and the launcher do with data, including what stays local and what is sent to Microsoft, Xbox, or Mojang.</p>
+      </div>
+      <a class="btn btn-primary" href="privacy.html">
+        Read the Privacy Policy
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="Shady Launcher home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 7.6c-1-1-2.4-1.6-4-1.6-2.4 0-4 1.2-4 3 0 1.7 1.2 2.5 3.8 3.1 2.6.6 3.9 1.4 3.9 3.2 0 1.9-1.7 3.2-4.2 3.2-1.8 0-3.4-.6-4.5-1.7"/>
+            </svg>
+          </span>
+          <span class="brand-text"><strong>SHADY</strong> <span>LAUNCHER</span></span>
+        </a>
+        <p class="muted small">An independent Windows launcher for Minecraft: Java Edition. Built to keep you in control of versions, instances, and mods.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="#faq">FAQ</a>
+        <a data-github-link href="https://github.com/" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom small muted">
+      <span>© <span data-year>2026</span> Shady Launcher. Independent third-party project.</span>
+      <span>Not affiliated with or endorsed by Microsoft or Mojang.</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

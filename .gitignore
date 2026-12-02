@@ -1,0 +1,14 @@
+# Private and operator-only material. Never publish or commit these.
+private-dashboard/
+private-dashboard/secrets/
+private-dashboard/logs/
+backups/
+downloads/
+DEPLOYMENT_PREPARATION.md
+DOWNLOADER_UPLOAD_CHECKLIST.md
+LOCAL_VERIFICATION_REPORT.md
+
+# Local and OS noise
+*.tmp
+.DS_Store
+Thumbs.db
